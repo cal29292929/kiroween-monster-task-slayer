@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monster Task Slayer 🎃</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Atmosphere -->
+  <div class="moon"></div>
+  <div class="fog fog-1"></div>
+  <div class="fog fog-2"></div>
+  <div class="fog fog-3"></div>
+  <span class="bat bat-1">🦇</span>
+  <span class="bat bat-2">🦇</span>
+  <span class="bat bat-3">🦇</span>
+
+  <!-- Header -->
+  <header class="site-header">
+    <h1>🎃 Monster Task Slayer</h1>
+    <div class="score-bar">
+      <span id="score-slain">☠️ Slain: <strong>0</strong></span>
+      <span id="score-remaining">👿 Remaining: <strong>0</strong></span>
+      <button id="mute-btn" class="btn-mute" title="Toggle sound">🔊</button>
+    </div>
+  </header>
+
+  <!-- Add Task Form -->
+  <section class="add-section">
+    <form id="add-form" novalidate>
+      <input
+        type="text"
+        id="task-input"
+        placeholder="Name your doom… (task title)"
+        maxlength="80"
+        autocomplete="off"
+      />
+      <select id="difficulty-select" title="Difficulty = monster HP">
+        <option value="1">Easy (1 HP)</option>
+        <option value="2" selected>Normal (2 HP)</option>
+        <option value="3">Hard (3 HP)</option>
+      </select>
+      <button type="submit" class="btn-summon">🧿 Summon</button>
+    </form>
+  </section>
+
+  <!-- Celebration Banner -->
+  <div id="celebration" class="celebration hidden" aria-live="polite">
+    🎉 ALL MONSTERS SLAIN! YOU WIN! 🎉
+  </div>
+
+  <!-- Monster Grid -->
+  <section class="monster-section">
+    <h2>⚔️ Active Monsters</h2>
+    <div id="monster-grid" class="monster-grid">
+      <p class="empty-hint" id="empty-hint">No monsters yet. Summon one above! 👆</p>
+    </div>
+  </section>
+
+  <!-- Graveyard -->
+  <section class="graveyard-section">
+    <h2>🪦 Graveyard</h2>
+    <div id="graveyard-list" class="graveyard-list">
+      <p class="empty-hint" id="graveyard-empty">No souls claimed… yet.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <span>Kiroween 2026 · Costume Contest · Pure static site</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
